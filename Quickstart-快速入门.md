@@ -48,8 +48,8 @@
 以上，是该框架的最基本逻辑。
 
 更详细的内容，可以参考：
-- [单元测试用例](cp-ddd-test)
-- [示例：订单履约中台](cp-ddd-example)
+- [单元测试用例](https://github.com/funkygao/cp-ddd-framework/tree/master/cp-ddd-test)
+- [示例：订单履约中台](https://github.com/funkygao/cp-ddd-framework/tree/master/cp-ddd-example)
 - [javadoc](https://funkygao.github.io/cp-ddd-framework/doc/apidocs/)
 - source code
 
