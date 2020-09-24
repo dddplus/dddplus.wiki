@@ -1,3 +1,3 @@
-- 如何防止业务架构腐化
+- 如何防止业务架构腐化 cp-ddd-enforce
 - 如何让DDD思想落实到代码
-- how to use Strangler
+- Strangler Pattern解决重构的平滑切换问题
