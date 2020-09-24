@@ -8,4 +8,9 @@
 ## 什么是具有中台特色的DDD?
 
 - 在`DDD`分层架构的基础上，增加了一个`spec layer`，它是中台与前台协同包(层)
+- 扩展点机制，以及由此基础上构建的步骤编排、个性化属性等机制
+- 领域服务，按照粒度大小，被分为3层：
+   - IDomainService
+   - IDomainStep
+   - BaseDomainAbility
 - 各层之间的数据转换，统一使用`MapStruct`
