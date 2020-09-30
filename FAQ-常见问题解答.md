@@ -7,6 +7,8 @@
 
 扩展点的使用收敛在[DomainAbility](https://github.com/funkygao/cp-ddd-framework/blob/master/cp-ddd-runtime/src/main/java/org/cdf/ddd/annotation/DomainAbility.java)，通过其`tags`进行多级分类管理。
 
+也有的开发可视化平台进行管理，不过本项目的可视化平台部分不提供开源。
+
 ## 什么是具有中台特色的DDD?
 
 - 在`DDD`分层架构的基础上，增加了一个`spec layer`，它是中台与前台协同包(层)，是`shared kernel`在中台架构下的演进
