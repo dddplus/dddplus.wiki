@@ -14,6 +14,8 @@
    - 真正把它跑起来，仔细观察日志
    - 你也可以设断点，单步跟踪它
    - 它很容易就跑起来
+- 阅读 [最佳实践](https://github.com/funkygao/cp-ddd-framework/wiki/Best-practice)
+   - 避免走弯路
 
 至此，你应该对该框架有了50%的认知，可以用它来为你服务了！
 
