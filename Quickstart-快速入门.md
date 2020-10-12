@@ -8,7 +8,7 @@
 
 不同的业务场景下，步骤的顺序不同，步骤项不同，例如：B2B场景，接单是由步骤(A, B, D, F)完成的；而B2C场景，接单是由步骤(C, D, E, M, N)组成的。[`IDomainStep`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IDomainStep.java)就是一种可以被编排的领域服务。
 
-步骤的编排，有些是可以预先计算的，有些是动态计算的，例如：在D步骤需要调用预分拣API，根据返回结果才能决定后续步骤，[这里是个动态步骤编排的例子](https://github.com/dddplus/dddplus-demo/blob/master/order-center-cp/cp-oc-domain/src/main/java/org/example/cp/oms/domain/step/submitorder/BasicStep.java)。
+步骤的编排，有些是可以预先计算的，有些是动态计算的，例如：在D步骤需要调用预分拣API，根据返回结果才能决定后续步骤，[这里是个步骤的动态编排示例](https://github.com/dddplus/dddplus-demo/blob/master/order-center-cp/cp-oc-domain/src/main/java/org/example/cp/oms/domain/step/submitorder/BasicStep.java)。
 
 步骤执行过程中，可能抛出异常，为了保证一致性，之前已经成功执行的步骤需要回滚，实现了`IDomainStep`的子类[`IRevokableDomainStep`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IRevokableDomainStep.java)就需要实现业务回滚操作。这些机制，是模板方法类[`StepsExecTemplate`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-runtime/src/main/java/io/github/dddplus/runtime/StepsExecTemplate.java)实现的。
 
