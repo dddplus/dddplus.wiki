@@ -6,7 +6,7 @@
 
 步骤，相当于隐藏业务细节而把业务活动进行拆解的抽象，体现的是Divide and Conquer思想。
 
-不同的业务场景下，步骤的顺序不同，步骤项不同，例如：B2B场景，接单是由步骤(A, B, D, F)完成的，而B2C场景，接单是由步骤(C, D, E, M, N)组成的。[`IDomainStep`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IDomainStep.java)就是一种可以被编排的领域服务。
+不同的业务场景下，步骤的顺序不同，步骤项不同，例如：B2B场景，接单是由步骤(A, B, D, F)完成的；而B2C场景，接单是由步骤(C, D, E, M, N)组成的。[`IDomainStep`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IDomainStep.java)就是一种可以被编排的领域服务。
 
 步骤的编排，有些是可以预先计算的，有些是完全动态决定的，例如：在D步骤需要调用预分拣API，根据返回结果才能决定后续步骤，[这里是个动态步骤编排的例子](https://github.com/dddplus/dddplus-demo/blob/master/order-center-cp/cp-oc-domain/src/main/java/org/example/cp/oms/domain/step/submitorder/BasicStep.java)。
 
