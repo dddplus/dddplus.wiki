@@ -34,7 +34,9 @@
 - [`Pattern`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-runtime/src/main/java/io/github/dddplus/annotation/Pattern.java)：业务模式，可以任意维度叠加的水平业务，解决中台部门内部的个性化
 - [`Partner`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-runtime/src/main/java/io/github/dddplus/annotation/Partner.java)：前台合作伙伴，维度唯一、不可叠加的垂直业务，解决前台部门的个性化，来扩展中台能力
 
-本质上，[`IIdentityResolver`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/ext/IIdentityResolver.java)，相当于把之前散落在各处的某个业务逻辑的**if**判断条件进行收敛，使得这些业务判断显式化，有形化，并有了个名字(统一语言)；[`IDomainExtension`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/ext/IDomainExtension.java)，相当于把**if**后面的code block显式化，有形化，并可以进行组织分工：前台部门开发前台的逻辑，中台部门开发中台的逻辑，协同建设一套企业级能力复用平台。
+本质上，[`IIdentityResolver`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/ext/IIdentityResolver.java)，相当于把之前散落在各处的某个业务逻辑的**if**判断条件进行收敛，使得这些业务判断显式化，有形化，并有了个名字(统一语言)。
+
+[`IDomainExtension`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/ext/IDomainExtension.java)，相当于把**if**后面的code block显式化，有形化，并可以进行组织分工：前台部门开发前台的逻辑，中台部门开发中台的逻辑，协同建设一套企业级能力复用平台。
 
 什么是业务场景？在中台下，它是不确定的。它可能是任意维度，甚至我们想象不到的维度。
 
@@ -53,7 +55,9 @@
 
 以上，是该框架的最基本逻辑。
 
-使用该框架时，主要的工作是理解该框架逻辑后，梳理业务，进行业务抽象，实现自己的`IDomainModel`，建立业务的领域模型。这样，通过该框架的规范和机制，就能够搭建起复杂多变的业务中台。
+使用该框架时，主要的工作是理解该框架逻辑后，梳理业务，进行业务抽象，实现自己的`IDomainModel`，建立自己业务的领域模型。
+
+这样，通过该框架的规范和机制，就能够搭建起复杂多变的业务中台。
 
 更详细的内容，可以参考：
 - [演示如何使用该框架实现一套订单履约中台](https://github.com/dddplus/dddplus-demo)
