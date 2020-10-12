@@ -23,7 +23,9 @@
 - [IDecideStepsExt](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/ext/IDecideStepsExt.java)，步骤编排扩展点，解决业务流程的不确定性
 - [IModelAttachmentExt](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/ext/IModelAttachmentExt.java)，解决业务模型的不确定性，可以简单理解为如何解决多业务场景下数据库字段的问题
 
-扩展点机制，实现了业务多态，但运行时一项业务到底是哪一个扩展点的实现来执行？这引出了[`IIdentityResolver`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/ext/IIdentityResolver.java)：业务身份解析器，根据[`IDomainModel`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/model/IDomainModel.java)判断该业务是否属于自己，同时与某一个扩展点实现进行绑定，从而完成扩展点的路由机制。
+扩展点机制，实现了业务多态，但运行时一项业务到底是哪一个扩展点的实现来执行？
+
+这引出了[`IIdentityResolver`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/ext/IIdentityResolver.java)：业务身份解析器，根据[`IDomainModel`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/model/IDomainModel.java)判断该业务是否属于自己，同时与某一个扩展点实现进行绑定，从而完成扩展点的路由机制。
 
 这里的业务身份是完全动态的，支持任意场景，满足业务不确定性的需求，而不是基于经验进行建模编码的机制。
 
