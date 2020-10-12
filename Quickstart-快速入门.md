@@ -1,4 +1,4 @@
-**Tip**：使用该框架，需要对`DDD`的分层架构有基本了解：该框架面向的是`DDD`的domain层开发，即面向业务沉淀层的开发框架。
+**Tip**：使用该框架，需要对`DDD`的分层架构有基本了解：该框架面向的是`DDD`的domain层的开发框架。
 
 [`IDomainService`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/model/IDomainService.java)，领域服务，在`DDD`里是facade，完成一个完整的业务活动，例如接单。
 
