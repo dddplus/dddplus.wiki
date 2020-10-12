@@ -10,6 +10,9 @@
    - 在[Quickstart](https://github.com/funkygao/cp-ddd-framework/wiki/Quickstart-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)的基础上，再看这张类图会轻松很多
    - 不建议一上来就看
 - 阅读[使用该框架实现一套订单履约中台的示例工程](https://github.com/dddplus/dddplus-demo)
+   - 真正把它跑起来，仔细观察日志
+   - 你也可以设断点，单步跟踪它
+   - 它很容易就跑起来
 
 至此，你应该对该框架有了50%的认知，可以用它来为你服务了！
 
