@@ -52,7 +52,7 @@
 使用该框架时，主要的工作是理解该框架逻辑后，梳理业务，进行业务抽象，实现自己的`IDomainModel`，建立业务的领域模型。这样，通过该框架的规范和机制，就能够搭建起复杂多变的业务中台。
 
 更详细的内容，可以参考：
-- [演示如何使用cp-ddd-framework实现一套订单履约中台](https://github.com/dddplus/dddplus-demo)
+- [演示如何使用该框架实现一套订单履约中台](https://github.com/dddplus/dddplus-demo)
 - [javadoc](https://funkygao.github.io/cp-ddd-framework/doc/apidocs/)
 - source code
 
