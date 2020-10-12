@@ -10,7 +10,7 @@
 
 步骤的编排，有些是可以预先计算的，有些是动态计算的，例如：在D步骤需要调用预分拣API，根据返回结果才能决定后续步骤，[一个步骤的动态编排示例](https://github.com/dddplus/dddplus-demo/blob/master/order-center-cp/cp-oc-domain/src/main/java/org/example/cp/oms/domain/step/submitorder/BasicStep.java)。
 
-步骤执行过程中，可能抛出异常，为了保证业务一致性，之前已经成功执行的步骤需要回滚，实现了`IDomainStep`的子类[`IRevokableDomainStep`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IRevokableDomainStep.java)就需要实现业务回滚操作。这些机制，是模板方法类[`StepsExecTemplate`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-runtime/src/main/java/io/github/dddplus/runtime/StepsExecTemplate.java)实现的。
+步骤执行过程中，可能抛出异常，为了保证业务一致性，之前已经成功执行的步骤需要回滚，实现了`IDomainStep`的子类[`IRevokableDomainStep`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IRevokableDomainStep.java)就需要实现业务回滚操作。这些机制，是模板方法类[`StepsExecTemplate`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-runtime/src/main/java/io/github/dddplus/runtime/StepsExecTemplate.java)实现的：一种Sagas Pattern实现。
 
 如何实现不同场景下对步骤的不同编排？同一个业务语义，不同场景的执行逻辑可能不同，例如：库存预占，有的商家要求零库存预占，有的要求缺量出库，有的要求预占失败要有冲正动作，有的要求预占成功后给商家回传状态等等，这如何解决？
 
