@@ -4,7 +4,7 @@
 
 接单在订单履约系统里，是非常复杂的过程，包括：服务产品校验，客户校验，供应商校验，店铺校验，承运商校验，增值服务校验，价格校验，促销规则校验，券抵扣，订单商品项校验，冷链的温层校验，目标仓寻源，承运商分单，库存预占，订单拆分，预分拣，地址解析等数十个(复杂场景甚至百个)的步骤，对应[`IDomainStep`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IDomainStep.java)：一个业务活动是由多个步骤组成的。
 
-步骤，相当于隐藏业务细节而把业务活动进行拆解的抽象。
+步骤，相当于隐藏业务细节而把业务活动进行拆解的抽象，体现的是Divide and Conquer思想。
 
 不同的业务场景下，步骤的顺序不同，步骤项不同，例如：B2B场景，接单是由步骤(A, B, D, F)完成的，而B2C场景，接单是由步骤(C, D, E, M, N)组成的。[`IDomainStep`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IDomainStep.java)就是一种可以被编排的领域服务。
 
