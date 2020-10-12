@@ -14,7 +14,7 @@
 
 如何实现不同场景下对步骤的不同编排？同一个业务语义，不同场景的执行逻辑可能不同，例如：库存预占，有的商家要求零库存预占，有的要求缺量出库，有的要求预占失败要有冲正动作，有的要求预占成功后给商家回传状态等等，这如何解决？
 
-这些问题，本质上属于业务的多态。在中台架构下，该问题更为突出，因为中台要覆盖更多的业务场景，即所谓的企业级能力复用平台。
+这些问题，本质上属于业务的多态。在中台架构下，该问题更为突出，因为中台要覆盖更多的业务场景，即所谓的`企业级能力复用平台`。
 
 这引出了[`IDomainExtension`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/ext/IDomainExtension.java)，扩展点：业务语义确定，但不同业务场景执行逻辑不同的业务功能点，即业务的多态。
 
@@ -36,7 +36,7 @@
 
 本质上，[`IIdentityResolver`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/ext/IIdentityResolver.java)，相当于把之前散落在各处的某个业务逻辑的**if**判断条件进行收敛，使得这些业务判断显式化，有形化，并有了个名字(统一语言 UL)。
 
-本质上，[`IDomainExtension`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/ext/IDomainExtension.java)，相当于把**if**后面的code block显式化，有形化，并可以进行组织分工：前台部门开发前台的逻辑，中台部门开发中台的逻辑，`InnerSource`机制更可能真正落地，协同建设一套企业级能力复用平台。
+本质上，[`IDomainExtension`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/ext/IDomainExtension.java)，相当于把**if**后面的code block显式化，有形化，并可以进行组织分工：前台部门开发前台的逻辑，中台部门开发中台的逻辑，`InnerSource`机制更可能真正落地，协同建设一套`企业级能力复用平台`。
 
 什么是业务场景？在中台下，它是不确定的。它可能是任意维度，甚至我们想象不到的维度。
 
