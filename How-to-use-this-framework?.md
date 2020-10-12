@@ -23,4 +23,6 @@
 
 这样，通过该框架的抽象、规范、机制和支撑，就能够搭建起属于你的复杂多变的业务中台。
 
+经过一段时间，你通过这个框架把系统搭起来了，也跑得不错，但马上你会遇到一些新的问题。是时候看看[完整解决方案](https://github.com/funkygao/cp-ddd-framework/wiki/Total-solutions-%E6%95%B4%E4%BD%93%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)了。。。
+
 Good luck!
