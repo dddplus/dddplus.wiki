@@ -2,7 +2,9 @@
 
 [`IDomainService`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/model/IDomainService.java)，领域服务，在`DDD`里是facade，完成一个完整的业务活动，例如接单。
 
-接单在订单履约系统里，是非常复杂的过程，包括：服务产品校验，客户校验，供应商校验，店铺校验，承运商校验，增值服务校验，价格校验，促销规则校验，券抵扣，订单商品项校验，冷链的温层校验，目标仓寻源，承运商分单，库存预占，订单拆分，预分拣，地址解析等数十个(复杂场景甚至百个)的步骤，对应[`IDomainStep`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IDomainStep.java)：一个业务活动是由多个步骤组成的。步骤，相当于隐藏业务细节而把业务活动进行拆解的抽象。
+接单在订单履约系统里，是非常复杂的过程，包括：服务产品校验，客户校验，供应商校验，店铺校验，承运商校验，增值服务校验，价格校验，促销规则校验，券抵扣，订单商品项校验，冷链的温层校验，目标仓寻源，承运商分单，库存预占，订单拆分，预分拣，地址解析等数十个(复杂场景甚至百个)的步骤，对应[`IDomainStep`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IDomainStep.java)：一个业务活动是由多个步骤组成的。
+
+步骤，相当于隐藏业务细节而把业务活动进行拆解的抽象。
 
 不同的业务场景下，步骤的顺序不同，步骤项不同，例如：B2B场景，接单是由步骤(A, B, D, F)完成的，而B2C场景，接单是由步骤(C, D, E, M, N)组成的。[`IDomainStep`](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IDomainStep.java)就是一种可以被编排的领域服务。
 
@@ -47,9 +49,10 @@
 
 以上，是该框架的最基本逻辑。
 
+使用该框架时，主要的工作是理解该框架逻辑后，梳理业务，进行业务抽象，实现自己的`IDomainModel`，建立业务的领域模型。这样，通过该框架的规范和机制，就能够搭建起复杂多变的业务中台。
+
 更详细的内容，可以参考：
-- [单元测试用例](https://github.com/funkygao/cp-ddd-framework/tree/master/dddplus-test)
-- [使用该框架的演示：订单履约中台](https://github.com/dddplus/dddplus-demo)
+- [演示如何使用cp-ddd-framework实现一套订单履约中台](https://github.com/dddplus/dddplus-demo)
 - [javadoc](https://funkygao.github.io/cp-ddd-framework/doc/apidocs/)
 - source code
 
