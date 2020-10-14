@@ -58,7 +58,7 @@
 更详细的内容，可以参考：
 - [演示如何使用该框架实现一套订单履约中台](https://github.com/dddplus/dddplus-demo)
 - [javadoc](https://funkygao.github.io/cp-ddd-framework/doc/apidocs/)
-- [如何使用该框架改造我的业务系统? 完整的使用手册](https://github.com/funkygao/cp-ddd-framework/wiki/How-to-use-this-framework%3F)
+- [如何使用该框架改造我的业务系统? 完整的使用手册](https://github.com/funkygao/cp-ddd-framework/wiki)
 - source code
 
 需要提醒的是，这是个**业务中台开发框架**，它能帮助你建立可落地的业务架构顶层设计，但它无法替代业务梳理、业务抽象、业务建模等具体工作。
