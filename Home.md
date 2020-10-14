@@ -8,7 +8,7 @@
 ## 建议步骤
 
 - 🎈 了解 [Why we need this framework](https://github.com/funkygao/cp-ddd-framework/wiki/Why-we-need-this-framework)
-   - 了解该框架产生的背景，解决的痛点
+   - 该框架产生的背景，解决的痛点
    - 快速识别你是否需要它
 - 🎈 阅读 [Quickstart](https://github.com/funkygao/cp-ddd-framework/wiki/Quickstart)
    - 了解该框架的核心逻辑和背后的设计思想
