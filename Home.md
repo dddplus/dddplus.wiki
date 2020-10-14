@@ -36,7 +36,7 @@
    - 错误码规范
    - 核心域和支撑域及交互
    - `IDomainService`体系
-- 实现类似[Demo项目](https://github.com/dddplus/dddplus-demo)的分层架构
+- 实现类似 [Demo项目](https://github.com/dddplus/dddplus-demo) 的分层架构
 - 建立自己的平台规范，赋能前中台协同
 - 如果需要
    - Plugin治理：灰度，版本，回滚，审计，追溯，etc
