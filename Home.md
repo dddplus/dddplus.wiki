@@ -19,6 +19,7 @@
 - 🎈 运行 [使用该框架实现的一套订单履约中台](https://github.com/dddplus/dddplus-demo)
    - [示例项目说明](https://github.com/funkygao/cp-ddd-framework/wiki/The-Demo)
    - 把它跑起来，观察日志，也可以设断点单步跟踪
+- 🎈 参考 [FAQ](https://github.com/funkygao/cp-ddd-framework/wiki/FAQ)
 - 🎈 深入 [最佳实践](https://github.com/funkygao/cp-ddd-framework/wiki/Best-practice)
 
 至此，你应该对该框架有了50%的认知，可以用它来为你服务了！
@@ -40,12 +41,12 @@
 
 这样，通过该框架的抽象、规范、机制和支撑，就能够搭建起属于你的复杂多变的业务中台。
 
+Yes，该框架的目标就是让你的业务开发始终有个顶层设计指导，让业务开发变成填空题，而不是综合题。
+
 ## Soon later
 
 经过一段时间，你通过这个框架把业务系统建起来了，也跑得不错，但马上你会遇到一些新的问题。
 
 是时候看看 [完整解决方案](https://github.com/funkygao/cp-ddd-framework/wiki/Total-solution) 了。。。
-
-此外，你也可以读一读 [FAQ](https://github.com/funkygao/cp-ddd-framework/wiki/FAQ)。
 
 Good luck!
