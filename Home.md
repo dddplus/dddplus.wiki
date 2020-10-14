@@ -18,7 +18,7 @@
    - 结合前几步的积累，再看这个图应该产生共鸣
 - 运行 [使用该框架实现的一套订单履约中台](https://github.com/dddplus/dddplus-demo)
    - [示例项目说明](https://github.com/funkygao/cp-ddd-framework/wiki/The-Demo)
-   - 真正把它跑起来，仔细观察日志，也可以设断点单步跟踪
+   - 把它跑起来，观察日志，也可以设断点单步跟踪
 - 阅读 [最佳实践](https://github.com/funkygao/cp-ddd-framework/wiki/Best-practice)
    - 避免走弯路
 
