@@ -1,1 +1,1 @@
-[cp-ddd-framework](/funkygao/cp-ddd-framework)
+[dddplus-framework](https://github.com/funkygao/cp-ddd-framework)
