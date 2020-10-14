@@ -1,5 +1,10 @@
 # How to use this framework?
 
+## 目标受众
+
+- 研发，架构师，技术经理
+- 有些技术基础的产品经理
+
 ## 建议的步骤
 
 - 阅读 [Why we need this framework?](https://github.com/funkygao/cp-ddd-framework/wiki/Why-we-need-this-framework)
