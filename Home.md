@@ -4,7 +4,7 @@
 
 - 阅读 [Why we need this framework?](https://github.com/funkygao/cp-ddd-framework/wiki/Why-we-need-this-framework%3F)
    - 了解该框架产生的背景，有助于更好地理解它
-- 阅读 [Quickstart](https://github.com/funkygao/cp-ddd-framework/wiki/Quickstart-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)
+- 阅读 [Quickstart](https://github.com/funkygao/cp-ddd-framework/wiki/Quickstart)
    - 了解该框架的核心抽象和背后的设计思想
    - 所谓顶层设计，就是抽象出一些实体和它们之间的交互关系
       - 我们的社会就是人与人之间的关系，只是人与人不同，人上面又有组织、地域、民族等上层抽象
