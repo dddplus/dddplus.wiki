@@ -52,4 +52,4 @@
 
 ## 更详细信息
 
-请查看[dddplus-demo](https://github.com/dddplus/dddplus-demo)
+请查看 [dddplus-demo code](https://github.com/dddplus/dddplus-demo)
