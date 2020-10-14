@@ -1,7 +1,15 @@
-你在进行业务开发时，是否遇到过这样的问题？
+### What problems does it solve
 
-[如何建立订单中台的思考](https://github.com/funkygao/cp-ddd-framework/wiki/Demo-explained-%E7%A4%BA%E4%BE%8B%E8%AF%B4%E6%98%8E)
-
-市面上有太多的技术架构资料：各种Pattern，各种重构方法，各种架构思想，但，我的业务代码到底该怎么写？
+- born for extension, the OCP
+- 业务逻辑的扩展：uncertain biz logic
+- 业务流程的扩展：uncertain biz flow
+- 业务模型的扩展：uncertain biz model
+- 业务的多态：polymorphic business
+- 业务前台与中台如何协同：synergy between BP and CP teams
+- 如何让中台架构特色的DDD稳稳当当落地：DDD seamlessly landing in code
+- 如何降低系统实现的复杂度：reduce entropy of the system
+- empower the system to evolve without corruption
+- 普通研发如何编写出优雅的业务代码：low threshold for average developer to build elegant biz code
+- and more
 
 TBD
