@@ -11,11 +11,11 @@
    - 该框架产生的背景，解决的痛点
    - 快速识别你是否需要它
 - 🎈 阅读 [Quickstart](https://github.com/funkygao/cp-ddd-framework/wiki/Quickstart)
-   - 了解该框架的核心逻辑和背后的设计思想
+   - 核心逻辑和背后的设计思想
    - 懵懵懂懂是正常的，此时还没有形成系统性认知
 - 🎈 掌握 [核心抽象类图](http://www.plantuml.com/plantuml/svg/XLHDRnCn4BtxLunwQW-fn3LQLIq4f1v0LSiTJUn9rehNZkpPfAZqlpDE7DWF8tAAvxrvyxttYJ5otpcLTjRlCM87BNfpZ9QPF6pG9HfWgKKJZjPlc-PekVrnVj_T0SUUbACD0mU8Tjio61j9imrUgJtg7Mu9dbo_jHwQvek8aRYzAP2VzKnnWvhWyT6GPyi_doa5Tw0unLUXG-i_lpBv9D9JE0V0jQEf_Mimv1wOKRSTUHR_cJ1fQ-Y5QPykg7QO4ZmX2ycFB94zHVMkb0zCSDK6XaWkeCcnhm0JVFkWIh6tj_cXPZMyK3nOJHL0Sb23_x04UYNTCrtV3DdFT0Yx773eLZ6AVmpEhMK68l2dHT3yMYnc3PtXiu5KUddASEz4HmBKyKZUK1GOruaZQeRIQjBVgHDVfh_GHqmb_uUrTH9SpImYkIM-f2rngvIDZUc_94CRxDs8DijjD8FLQYNljyJ8LhzB46-AMXqygGaqsR4SkXWAFksrC3fatLwNAPqwUwFKU8FAeEhBKy3ghinLAfrNqmqfYkDQwgpgtStBF7FBdVqJBaTN6M4ZiBHzN7QnLHAhbRa45pGoLVYBnTqbjoMiPPnrIiclKDIdu5au525BeybNbSzZY6ItixsGb2egyjR1a2fnotCUkDWh-vgr1_rOGeYwfSHHG7LFtkHl_cy0)
    - 掌握这个框架的世界观，心智模型
-   - 结合前几步的积累，再看这个图应该产生共鸣
+   - 结合前几步的积累，再看这个类图应该产生共鸣
 - 🎈 运行 [使用该框架实现的一套订单履约中台](https://github.com/dddplus/dddplus-demo)
    - [示例项目说明](https://github.com/funkygao/cp-ddd-framework/wiki/The-Demo)
    - 把它跑起来，观察日志，也可以设断点单步跟踪
