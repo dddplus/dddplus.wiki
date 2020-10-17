@@ -23,6 +23,7 @@ DDDplus(即，cp-ddd-framework)，轻量级业务中台开发框架，一套为�
 - 如何让代码成为领域知识？
    - 如何让代码反映业务？
    - 代码如何能反应PRD的内容？
+   - 如何让产品和技术间形成一致性产出物？
    - 听说过`code is documentation`，但什么是`code is domain knowledge`?
    - 代码的结构化
    - 系统是否支持我以不同粒度不同视角从不同维度低成本地梳理出业务？
