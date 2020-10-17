@@ -1,6 +1,6 @@
 # DDDplus，一个轻量级业务中台开发框架
 
-[github 项目地址](https://github.com/funkygao/cp-ddd-framework)
+[DDDplus github 项目地址](https://github.com/funkygao/cp-ddd-framework)
 
 DDDplus，一套轻量级业务中台开发框架，一套为程序员服务的框架。
 
@@ -14,4 +14,4 @@ DDDplus，一套轻量级业务中台开发框架，一套为程序员服务的�
 
 ![](https://github.com/funkygao/cp-ddd-framework/blob/master/doc/assets/img/landscape.png)
 
-[github 项目地址](https://github.com/funkygao/cp-ddd-framework)
+[DDDplus github 项目地址](https://github.com/funkygao/cp-ddd-framework)
