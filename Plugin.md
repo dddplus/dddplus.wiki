@@ -15,6 +15,7 @@
 ### 插件的回滚
 
 ```
+Container常驻内存
 Container.loadPlugin
 ```
 
