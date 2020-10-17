@@ -80,8 +80,6 @@ TBD
 - 我采用DDDplus开发(重构)出了新系统，如何安全地线上切换？
 - 刚开始，代码非常漂亮，如何保证它一直漂亮？
 
-## 业务中台建设全景图
-
-![](https://github.com/funkygao/cp-ddd-framework/blob/master/doc/assets/img/landscape.png)
+以上这些问题，都可以在 [DDDplus](https://github.com/funkygao/cp-ddd-framework) 里找到答案。
 
 [DDDplus github 项目地址](https://github.com/funkygao/cp-ddd-framework)
