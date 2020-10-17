@@ -28,7 +28,7 @@
 
 ### 为你所用
 
-- ✍️  梳理业务
+- 🖊 梳理业务
 - ✍️ 业务抽象
    - 提炼扩展点 `IDomainExtension`
    - 领域步骤 `IDomainStep`
