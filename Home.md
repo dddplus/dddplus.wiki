@@ -5,7 +5,7 @@
 - 研发，架构师，技术经理
 - 有点技术基础的产品经理
 
-## 建议步骤
+## 推荐步骤
 
 - 🎈 了解 [Why we need this framework](https://github.com/funkygao/cp-ddd-framework/wiki/Why-we-need-this-framework)
    - 该框架产生的背景，解决的痛点
