@@ -1,4 +1,12 @@
-### What problems does it solve
+# DDDplus 项目背景
+
+## 业务开发痛点
+
+- 如何更好的构建软件？
+- 如何让代码变成知识？
+
+
+## What problems does it solve
 
 - born for extension, the OCP
 - 业务逻辑的扩展：uncertain biz logic
