@@ -29,17 +29,17 @@
 ### 为你所用
 
 - ✍️ 梳理业务
-- 业务抽象
+- ✍️ 业务抽象
    - 提炼扩展点 `IDomainExtension`
    - 领域步骤 `IDomainStep`
    - 模型扩展 `IModelAttachmentExt`
-- 实现自己的`IDomainModel`，建立自己业务的领域模型
+- ✍️ 实现自己的`IDomainModel`，建立自己业务的领域模型
    - 异常机制
    - 错误码规范
    - 核心域和支撑域及交互
    - `IDomainService`体系
-- 实现类似 [Demo项目](https://github.com/dddplus/dddplus-demo) 的分层架构
-- 建立自己的平台规范，赋能前中台协同
+- ✍️ 实现类似 [Demo项目](https://github.com/dddplus/dddplus-demo) 的分层架构
+- ✍️ 建立自己的平台规范，赋能前中台协同
 - 如果需要
    - Plugin治理：灰度，版本，回滚，审计，追溯，etc
    - 业务模型的可视化和配置化
