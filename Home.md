@@ -18,8 +18,8 @@
    - 把它跑起来，观察日志，也可以设断点单步跟踪
 - 🎈 参考 [FAQ](https://github.com/funkygao/cp-ddd-framework/wiki/FAQ)
 - 🎈 深入 [最佳实践](https://github.com/funkygao/cp-ddd-framework/wiki/Best-practice)
-- 🎈 了解 [架构演进](https://github.com/funkygao/cp-ddd-framework/wiki/Evolvement)
-   - 预知未来，心中有数
+- 🎈 预知 [架构演进](https://github.com/funkygao/cp-ddd-framework/wiki/Evolvement)
+   - 运筹帷幄
 
 至此，你应该对该框架有了50%的认知，可以用它来为你服务了！
 
