@@ -2,6 +2,8 @@
 
 [DDDplus github 项目地址](https://github.com/funkygao/cp-ddd-framework)
 
+----
+
 DDDplus，轻量级业务中台开发框架，一套为程序员服务的框架。
 
 以DDD思想为基础，致力于业务资产的沉淀和传承，全方位解决复杂业务场景的扩展问题，实现中台核心要素，赋能中台建设。
