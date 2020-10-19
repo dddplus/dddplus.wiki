@@ -1,4 +1,4 @@
-# Misc stuff
+# Miscellaneous stuff
 
 >软件开发总成本 = 开发成本 + 维护成本；软件维护成本 = 理解成本 + 修改成本 + 测试成本 + 部署成本
 
@@ -22,3 +22,7 @@
 - 设计债务：设计坏味道、违反设计原则
 - 测试债务：测试不充分、测试设计不合理
 - 文档债务：缺少文档、文档糟糕及文档过期
+
+## References
+
+- [各种驱动开发](https://www.infoq.com/articles/star-driven-approaches/)
