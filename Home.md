@@ -23,8 +23,6 @@
 
 至此，你应该对该框架有了50%的认知，可以用它来为你服务了！
 
-关于扩展点，还想[多说一句](https://github.com/funkygao/cp-ddd-framework/wiki/Extension)。
-
 ## 为你所用
 
 接下来，是你需要做的工作：
