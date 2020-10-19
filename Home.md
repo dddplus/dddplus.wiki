@@ -2,12 +2,12 @@
 
 ## 推荐步骤
 
-- 🎈 了解 [Why we need this framework](https://github.com/funkygao/cp-ddd-framework/wiki/Why-we-need-this-framework)
+- 🎈 了解 [业务开发痛点](https://github.com/funkygao/cp-ddd-framework/wiki/Why-we-need-this-framework)
    - 该框架产生的背景，解决的痛点
    - 了解它的来龙去脉，你会更理解其背后的设计逻辑
    - 快速识别你是否需要它
 - 🎈 学习 [快速理解DDD](https://github.com/funkygao/cp-ddd-framework/wiki/DDD)
-   - DDD核心价值，为什么落地难，我们如何解决的
+   - DDD核心价值，为什么落地难
 - 🎈 知晓 [DDDplus框架本质](https://github.com/funkygao/cp-ddd-framework/wiki/Framework)
 - 🎈 阅读 [Quickstart](https://github.com/funkygao/cp-ddd-framework/wiki/Quickstart)
    - 核心逻辑和背后的设计思想
