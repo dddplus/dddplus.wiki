@@ -4,12 +4,17 @@ GoF Design Pattern、EIP、Refactoring、P of EAA等，它们的理念是通过�
 
 DDD是真正解决业务问题的架构思想：
 - 业务和技术解耦
+   - 控制软件的复杂性
+   - 避免业务逻辑的复杂度与技术实现的复杂度混淆在一起
 - 统一并一致的领域建模和代码实现
-- 控制软件的复杂性
+   - 分析模型和设计模型不再割裂
+   - 以领域为核心的分层架构
 - 改变过去`Service + 数据库`技术驱动开发模式
    - 回归业务本质
    - 沉淀出反映领域知识并聚集于关键概念的模型
 - 统一语言，代码的业务表达能力高
+
+>Domain Driven Design (DDD) is about mapping business domain concepts into software artifacts.
 
 ## 为什么DDD难落地？
 
