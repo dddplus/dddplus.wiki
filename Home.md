@@ -8,6 +8,7 @@
    - 快速识别你是否需要它
 - 🎈 学习 [快速理解DDD](https://github.com/funkygao/cp-ddd-framework/wiki/DDD)
    - DDD核心价值，为什么落地难，我们如何解决的
+- 🎈 知晓 [DDDplus框架本质](https://github.com/funkygao/cp-ddd-framework/wiki/Framework)
 - 🎈 阅读 [Quickstart](https://github.com/funkygao/cp-ddd-framework/wiki/Quickstart)
    - 核心逻辑和背后的设计思想
    - 懵懵懂懂是正常的，此时还没有形成系统性认知
