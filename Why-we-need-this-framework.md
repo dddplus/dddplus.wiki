@@ -90,4 +90,4 @@
 
 中台架构，更多停留在思想和方法论上，具体在代码层面如何落地，目前是空白。
 
-[DDDplus](https://github.com/funkygao/cp-ddd-framework)，一套轻量级业务中台开发框架，解决了这些空白。
+[DDDplus](https://github.com/funkygao/cp-ddd-framework)，一套轻量级业务中台开发框架，填补了这些空白。
