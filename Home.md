@@ -2,7 +2,7 @@
 
 ## 推荐步骤
 
-- 🎈 了解 [业务开发痛点](https://github.com/funkygao/cp-ddd-framework/wiki/Why-we-need-this-framework)
+- 🎈 了解 [业务开发痛点](Why-we-need-this-framework)
    - 该框架产生的背景，解决的痛点
    - 了解它的来龙去脉，你会更理解其背后的设计逻辑
 - 🎈 学习 [快速理解DDD](https://github.com/funkygao/cp-ddd-framework/wiki/DDD)
