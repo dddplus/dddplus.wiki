@@ -9,7 +9,7 @@
 
 中台部门要实现一套`订单中台`(OMS)，以订单为线索，实现销售订单的物流履约全生命周期管理，支持全渠道、全场景，为多个快速发展的业务前台BP赋能。
 
-[OMS的业务入门](https://github.com/funkygao/oms/blob/master/README.md)。
+[OMS业务入门](https://github.com/funkygao/oms/blob/master/README.md)。
 
 通过OMS，使得订单执行过程中的相关系统，例如TMS，WMS，BMS等成为一个有机整体，并为持续优化提供有力的数据支持。
 
