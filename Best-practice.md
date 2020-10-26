@@ -8,4 +8,4 @@ TBD
 
 [如何组织代码的module和package](Package-layout)
 
-最近实践，不是停留在文档、培训等约束性弱的体系，而是通过[ddd-archetype](https://github.com/dddplus/dddplus-archetype)直接落地到代码。
+最佳实践，不是停留在文档、培训等约束性弱的体系，而是通过[ddd-archetype](https://github.com/dddplus/dddplus-archetype)直接落地到代码。
