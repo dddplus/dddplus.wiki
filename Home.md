@@ -4,10 +4,9 @@
 
 - 🎈 了解 [业务开发痛点](Why-we-need-this-framework)
    - 该框架产生的背景，解决的痛点
-   - 了解它的来龙去脉，你会更理解其背后的设计逻辑
-- 🎈 学习 [快速理解DDD](DDD)
+- 🎈 理解 [经典DDD和DDDplus的改进](DDD)
    - DDD核心价值，为什么落地难
-- 🎈 知晓 [DDDplus框架本质](Framework)
+   - DDDplus是如何解决DDD的问题的
 - 🎈 阅读 [Quickstart](Quickstart)
    - 核心逻辑和背后的设计思想
    - 懵懵懂懂是正常的，此时还没有形成系统性认知
@@ -16,6 +15,8 @@
 - 🎈 运行 [使用该框架实现的一套订单履约中台](https://github.com/dddplus/dddplus-demo)
    - 先了解 [示例项目说明](The-Demo)
    - 把它跑起来，观察日志，也可以设断点单步跟踪
+- 🎈 尝试 使用[ddd-archetype](https://github.com/dddplus/dddplus-archetype)从头创建一个集成DDDplus的工程
+   - 一个中台项目的骨架
 - 🎈 参考 [FAQ](FAQ)
 - 🎈 深入 [最佳实践](Best-practice)
 - 🎈 预知 [架构演进](Evolvement)
