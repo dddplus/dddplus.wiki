@@ -5,22 +5,24 @@ GoF Design Pattern、EIP、Refactoring、P of EAA等，它们的理念是通过�
 DDD是真正解决业务问题的架构思想：
 - 业务和技术解耦
    - 控制软件的复杂性
-   - 避免业务逻辑的复杂度与技术实现的复杂度混淆在一起
+   - 避免业务逻辑的复杂度与技术实现的复杂度混淆在一起，因为他们变化的维度不同
+   - 把业务逻辑集中到domain一层，使得产品和研发能有一个共同的代码交流场所
 - 统一并一致的领域建模和代码实现
    - 分析模型和设计模型不再割裂
-   - 以领域为核心的分层架构
+   - 以领域为核心的分层架构，技术手段通过倒置依赖进行隔离
 - 改变过去`Service + 数据库`技术驱动开发模式
    - 回归业务本质，代码有更强的业务表达能力
    - 沉淀出反映领域知识并聚集于关键概念的模型
+   - 解放研发生产力，不再束手束脚，可以充分发挥面向对象的优势写业务代码
 - 统一语言，代码的业务表达能力高
 
 >Domain Driven Design (DDD) is about mapping business domain concepts into software artifacts.
 
 ## 为什么DDD难落地？
 
-由于DDD不是一套框架，而是一种架构思想，所以在代码层面缺乏了足够的约束，导致DDD在实际应用中上手门槛很高，甚至可以说绝大部分人都对它的理解有所偏差。
+由于DDD不是一套框架，而是一种架构思想，所以在代码层面缺乏了足够的约束，导致DDD在实际应用中上手门槛很高，理解上容易产生偏差。
 
-绝大部分人在实际应用当中仅仅用到了DDD的建模的思想，而其对于整个架构体系的思想无法落地。
+有人戏称DDD是"阳春白雪"。
 
 - 框架易学，思想难学
 - DDD的最佳实践太少，没有标准
@@ -41,7 +43,6 @@ DDD是真正解决业务问题的架构思想：
 - 前中台业务解耦，隔离机制
 - 能力的上浮和下沉机制
 
-
 ## Why framework matters?
 
 >If every developer is allowed to implement their own architecture, you can easily end up with lots of optimised but fragmented ideas in the code base. Over time this becomes unmaintainable. It is better to have guidance and direction on how the software should be built into a single defined vision.
@@ -58,14 +59,24 @@ DDDplus，一套轻量级业务中台开发框架，填补了这些空白。
 
 ## DDDplus
 
-- 以DDD架构思想为本
-   - 弱化了一些价值不大的概念和术语
-   - 降低落地成本，为研发减负
-- DDD之上提炼出复杂业务场景的核心抽象
-- 全方位解决复杂业务场景的扩展问题
-- 它本身也可以再次扩展
-   - 该框架提供了为外部输出内部状态机制
-   - 之上建立：业务可视化平台
-   - 之上建立：监控，服务治理等
-- 提供了前、中台解耦的开发和运营模式
-- 此外，提供了完整解决方案，持续保证落地质量
+- 以DDD架构思想为本，面向复杂业务场景架构设计
+   - 通过代码框架提供足够约束，让DDD不再仅停留在思想层面
+   - 降低DDD上手门槛，为研发减负，防止落地偏差
+   - 降低复杂度，持续保障业务资产的可沉淀可传承
+   - 提供[dddplus-archetype](https://github.com/dddplus/dddplus-archetype)，自动生成包含最佳实践的工程脚手架
+- 14个核心业务抽象(常用的9个)，勾勒出业务中台骨架
+   - 中台架构的顶层设计
+   - 以不变应万变
+   - 研发填空式开发
+- 全方位解决业务的不确定性
+   - 业务逻辑、流程、逻辑模型、数据模型的扩展、多态体系
+   - 框架本身支持再次扩展
+   - 扩展业务包支持不重启热更新
+- 支撑中台战略的复杂生态协作
+   - 前台、中台解耦
+   - 业务隔离
+   - InnerSource协同机制
+- 完整的解决方案
+   - 业务能力演化，业务测试，最佳实践，架构持续防腐，重构的导流验证，绞杀者落地方案等
+   - 提供[一套完整的Demo工程](https://github.com/dddplus/dddplus-demo)，手把手真实场景教学
+
