@@ -17,4 +17,6 @@
 
 - [DDDplus，中台的完整解决方案](Total-solution)
 - [一套使用 DDDplus 开发的订单履约中台例子](The-Demo)
+- [DDDplus快速入门](Quickstart)
+- [DDDplus的业务扩展包机制](Plugin)
 
