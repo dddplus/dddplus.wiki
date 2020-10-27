@@ -1,8 +1,8 @@
 ## Why DDD matters?
 
-GoF Design Pattern、EIP、Refactoring、P of EAA等，它们的理念是通过技术手段解决技术问题，并没有根本上解决业务的问题。
+Note: 本文只讨论DDD的战术层面，BC/ContextMap等战略层面不在本文范围内，目标场景：你已经明确了要建设XXX中心，如何使用DDD把它建好的问题。
 
-本文只讨论DDD的战术层面，BC/ContextMap等战略层面不在本文范围内，目标场景：你已经明确了要建设XXX中心，如何使用DDD把它建好的问题。
+GoF Design Pattern、EIP、Refactoring、P of EAA等，它们的理念是通过技术手段解决技术问题，并没有根本上解决业务的问题。
 
 DDD是真正解决业务问题的架构思想：
 - 把业务设计和业务开发统一，产品同学和研发统一
