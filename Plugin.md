@@ -4,7 +4,7 @@
 
 ## Plugin Jar
 
-Plugin Jar是可以被动态加载的Jar，它有两种形式：
+Plugin Jar是可以被动态加载的Jar，DDDplus里定义为“业务扩展包”，它有两种形式：
 - (Pattern + Extension) 
 - (Partner + Extension)
 
