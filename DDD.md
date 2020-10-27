@@ -66,6 +66,8 @@ DDD是真正解决业务问题的架构思想：
 
 >If every developer is allowed to implement their own architecture, you can easily end up with lots of optimised but fragmented ideas in the code base. Over time this becomes unmaintainable. It is better to have guidance and direction on how the software should be built into a single defined vision.
 
+and
+
 >There should be one-- and preferably only one --obvious way to do it.
 
 ## 业务开发框架现状
@@ -82,8 +84,7 @@ DDDplus，一套轻量级业务中台开发框架，填补了这些空白。
    - 通过代码框架提供足够约束，让DDD不再仅停留在思想层面
    - 降低DDD上手门槛，为研发减负，防止落地偏差
    - 降低复杂度，持续保障业务资产的可沉淀可传承
-   - 提供[dddplus-archetype](https://github.com/dddplus/dddplus-archetype)，自动生成包含最佳实践的工程脚手架
-      - 把最佳实践通过代码形式送到研发面前，触手可得
+   - 提供[dddplus-archetype](https://github.com/dddplus/dddplus-archetype)，把最佳实践送到距离研发同学最近的地方
 - 14个核心业务抽象(常用的9个)，勾勒出业务中台骨架
    - 中台架构的顶层设计
    - 以不变应万变
