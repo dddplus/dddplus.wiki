@@ -19,4 +19,4 @@
 - [手把手教会你使用DDDplus搭建一套订单履约中台](https://github.com/dddplus/dddplus-demo)
 - [DDDplus 业务中台开发框架 快速入门](Quickstart)
 - [DDDplus的业务扩展包机制](Plugin)
-
+- [通过 DDDplus 重构遗留系统的正确姿势](Legacy)
