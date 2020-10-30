@@ -5,3 +5,5 @@
 
 [![dddplus-spec javadoc](https://javadoc.io/badge2/io.github.dddplus/dddplus-spec/javadoc.svg?label=dddplus-spec)](https://javadoc.io/doc/io.github.dddplus/dddplus-spec)
 [![javadoc](https://javadoc.io/badge2/io.github.dddplus/dddplus-runtime/javadoc.svg?label=dddplus-runtime)](https://javadoc.io/doc/io.github.dddplus/dddplus-runtime)
+
+[![Project Stats](https://www.openhub.net/p/dddplus/widgets/project_thin_badge.gif)](https://www.openhub.net/p/dddplus)
