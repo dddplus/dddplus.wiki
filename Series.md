@@ -3,7 +3,7 @@
 - [一个应对复杂业务场景的业务中台开发框架](https://github.com/funkygao/cp-ddd-framework/blob/master/README.md)
 - [为什么需要一套 DDDplus 这样的业务开发框架?](Why-we-need-this-framework)
 - [DDD的本质思考，如何稳稳当当落地到中台](DDD)
-- [5分钟搭建一套中台骨架](5m)
+- [5分钟搭建一套仓储中台](https://github.com/dddplus/dddplus-archetype-demo)
 
 ### IfNec
 
