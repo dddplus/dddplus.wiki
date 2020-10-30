@@ -4,4 +4,4 @@
 [![Slack DDDplus](https://img.shields.io/badge/slack-dddplus-yellow.svg?logo=slack)](http://dddplus.slack.com/)
 
 [![dddplus-spec javadoc](https://javadoc.io/badge2/io.github.dddplus/dddplus-spec/javadoc.svg?label=dddplus-spec)](https://javadoc.io/doc/io.github.dddplus/dddplus-spec)
-[![javadoc](https://javadoc.io/badge2/io.github.dddplus/dddplus-runtime/javadoc.svg)](https://javadoc.io/doc/io.github.dddplus/dddplus-runtime)
+[![javadoc](https://javadoc.io/badge2/io.github.dddplus/dddplus-runtime/javadoc.svg?label=dddplus-runtime)](https://javadoc.io/doc/io.github.dddplus/dddplus-runtime)
