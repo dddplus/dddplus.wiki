@@ -3,6 +3,8 @@
 [![Total Alerts](https://img.shields.io/lgtm/alerts/g/funkygao/cp-ddd-framework.svg?logo=lgtm&logoWidth=18)](https://lgtm.com/projects/g/funkygao/cp-ddd-framework/alerts/)
 [![Slack DDDplus](https://img.shields.io/badge/slack-dddplus-yellow.svg?logo=slack)](http://dddplus.slack.com/)
 ![](http://img.shields.io/github/contributors/funkygao/cp-ddd-framework.svg)
+[![Mentioned in Awesome DDD](https://awesome.re/mentioned-badge-flat.svg)](https://github.com/heynickc/awesome-ddd#jvm)
+
 
 [![dddplus-spec javadoc](https://javadoc.io/badge2/io.github.dddplus/dddplus-spec/javadoc.svg?label=dddplus-spec)](https://javadoc.io/doc/io.github.dddplus/dddplus-spec)
 [![javadoc](https://javadoc.io/badge2/io.github.dddplus/dddplus-runtime/javadoc.svg?label=dddplus-runtime)](https://javadoc.io/doc/io.github.dddplus/dddplus-runtime)
