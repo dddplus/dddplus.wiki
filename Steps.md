@@ -1,0 +1,17 @@
+# 领域步骤
+
+实际上是对一个业务活动的问题分解和抽象，而且是基于业务而非技术的，[IDomainStep](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IDomainStep.java)和[IRevokableDomainStep](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IRevokableDomainStep.java)是落地到代码的体现。
+
+## Demo
+
+![](https://github.com/funkygao/cp-ddd-framework/blob/master/doc/assets/img/steps.png)
+
+![](https://github.com/funkygao/cp-ddd-framework/blob/master/doc/assets/img/steps-solution.png)
+
+### Explained
+
+具体使用时，可以使用[Step](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-runtime/src/main/java/io/github/dddplus/annotation/Step.java)的`tags`表达`阶段`
+
+## Notice
+
+Step本身不考虑(中间状态)持久化的问题，交给DDDplus使用者自行处理。
