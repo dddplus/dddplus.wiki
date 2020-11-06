@@ -9,3 +9,5 @@
 [![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/4361/badge)](https://bestpractices.coreinfrastructure.org/projects/4361)
 
 [![Project Stats](https://www.openhub.net/p/dddplus/widgets/project_thin_badge.gif)](https://www.openhub.net/p/dddplus)
+
+[![HitCount](http://hits.dwyl.com/funkygao/cp-ddd-framework.svg)](http://hits.dwyl.com/funkygao/cp-ddd-framework)
