@@ -11,3 +11,5 @@
 [![Project Stats](https://www.openhub.net/p/dddplus/widgets/project_thin_badge.gif)](https://www.openhub.net/p/dddplus)
 
 [![HitCount](http://hits.dwyl.com/funkygao/cp-ddd-framework.svg)](http://hits.dwyl.com/funkygao/cp-ddd-framework)
+
+[![Stargazers over time](https://starchart.cc/funkygao/cp-ddd-framework.svg)](https://starchart.cc/funkygao/cp-ddd-framework)
