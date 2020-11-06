@@ -1,14 +1,14 @@
 # 领域步骤
 
-实际上是对一个业务活动的问题分解和抽象，而且是基于业务而非技术的，[IDomainStep](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IDomainStep.java)和[IRevokableDomainStep](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IRevokableDomainStep.java)是落地到代码的体现。
+实际上是对一个业务活动的问题分解和抽象，而且是基于业务而非技术的，[IDomainStep](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IDomainStep.java) 和 [IRevokableDomainStep](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IRevokableDomainStep.java)是落地到代码的体现。
 
 ## Demo
 
-### 业务PRD
+### 原始的业务PRD
 
 ![](https://github.com/funkygao/cp-ddd-framework/blob/master/doc/assets/img/steps.png)
 
-### 业务梳理和抽象
+### 业务梳理和抽象后
 
 ![](https://github.com/funkygao/cp-ddd-framework/blob/master/doc/assets/img/steps-solution.png)
 
@@ -18,4 +18,5 @@
 
 ## Notice
 
-Step本身不考虑(中间状态)持久化的问题，交给DDDplus使用者自行处理。
+- Step本身不考虑(中间状态)持久化的问题，交给DDDplus使用者自行处理
+- 回滚使用的机制是Sagas模式，best effort，需要更严格一致性的场景，研发可以自行实现
