@@ -2,6 +2,8 @@
 
 实际上是对一个业务活动的问题分解和抽象，而且是基于业务而非技术的，[IDomainStep](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IDomainStep.java) 和 [IRevokableDomainStep](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-spec/src/main/java/io/github/dddplus/step/IRevokableDomainStep.java)是落地到代码的体现。
 
+DDDplus中，Step是可以被编排的步骤，在不同场景下需要的步骤和顺序可以不同，甚至步骤的编排是支持动态的。
+
 ## Demo
 
 ### 原始的业务PRD
