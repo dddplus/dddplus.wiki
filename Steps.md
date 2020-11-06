@@ -16,7 +16,7 @@ DDDplus中，Step是可以被编排的步骤，在不同场景下需要的步骤
 
 ### Explained
 
-具体使用时，可以使用[Step](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-runtime/src/main/java/io/github/dddplus/annotation/Step.java)的`tags`表达`阶段`
+具体使用时，可以使用[Step](https://github.com/funkygao/cp-ddd-framework/blob/master/dddplus-runtime/src/main/java/io/github/dddplus/annotation/Step.java)的 `tags` 表达 `阶段`
 
 ## Notice
 
