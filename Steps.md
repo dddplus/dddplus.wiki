@@ -4,7 +4,11 @@
 
 ## Demo
 
+### 业务PRD
+
 ![](https://github.com/funkygao/cp-ddd-framework/blob/master/doc/assets/img/steps.png)
+
+### 业务梳理和抽象
 
 ![](https://github.com/funkygao/cp-ddd-framework/blob/master/doc/assets/img/steps-solution.png)
 
