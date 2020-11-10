@@ -4,6 +4,7 @@ Note: 本文只讨论DDD的战术层面，BC/ContextMap等战略层面不在本�
 
 目标场景：你已经明确了要建设XXX中心，如何使用DDD把它建好的问题。
 
+
 GoF Design Pattern、EIP、Refactoring、P of EAA等，它们的理念是通过技术手段解决技术问题，并没有根本上解决业务的问题。
 
 DDD是真正解决业务问题的架构思想：
@@ -27,7 +28,7 @@ DDD是真正解决业务问题的架构思想：
    - 回归业务本质，代码有更强的业务表达能力
    - 沉淀出反映领域知识并聚焦于关键概念的模型
    - 激发研发同学热情，解放研发生产力，不再束手束脚，可以充分发挥面向对象的优势写业务代码
-      - OO思想在解决业务问题上是非常理想的，不二选择
+      - OO思想在解决业务问题上是非常理想的不二选择
 
 >Domain Driven Design (DDD) is about mapping business domain concepts into software artifacts.
 
